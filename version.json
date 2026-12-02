@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "1.13",
+  "versionCode": 15,
+  "versionName": "1.14",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Esquinas cerradas hasta conectar muro, colisión física de balas (ventanas y puertas), torretas en su nivel al apilar muro encima, rodeo de obstáculos para zombis, paso fluido en 2.º piso e IA táctica de mercenarios."
+  "notes": "Paso fluido en todos los niveles de muralla, aterrizaje y daño por caída calculados hasta el siguiente nivel inferior, y mejoras ocultas hasta colocar su estructura."
 }
