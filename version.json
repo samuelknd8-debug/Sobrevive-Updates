@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.11",
+  "versionCode": 13,
+  "versionName": "1.12",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Escalera militar pegada al muro, resistencia de muros separada de pisos apilables, bloqueo hacia el exterior en muros intactos y cruce de zombis en muros destruidos."
+  "notes": "Muros cerrados por fuera con acceso cada 3 bloques, mochila estilo matriz con contadores, botones de colocación rediseñados, torreta anclada con 180° de visión y escalera vinculada al muro adyacente."
 }
