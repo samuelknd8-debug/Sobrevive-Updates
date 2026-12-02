@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "1.16",
+  "versionCode": 18,
+  "versionName": "1.17",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Autoayuda con línea de visión despejada, opción para desactivar autoayuda en ajustes y pausa, ajustes iniciales persistentes por defecto y pantalla de inicio más limpia."
+  "notes": "Reparación de torretas (desactivada en Difícil; sin reparación en Épico), escalado gradual en escaleras al empujar y salto en la dirección del joystick."
 }
