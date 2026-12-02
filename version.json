@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Ajustes al inicio con dificultad, autoayuda al apuntar (Fácil/Medio), mayor rango de torretas, esquinas de mapa de color, colisión con árboles/rocas y zombis/gigantes redimensionados."
+  "notes": "Corrección crítica de bucle de juego (movimiento, enemigos y cambio de cámara en HUD)."
 }
