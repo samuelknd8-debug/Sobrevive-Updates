@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Corrección crítica de bucle de juego (movimiento, enemigos y cambio de cámara en HUD)."
+  "notes": "En 1ra y 3ra persona se oculta el joystick derecho y se dispara manteniendo tocada la mitad derecha de la pantalla."
 }
