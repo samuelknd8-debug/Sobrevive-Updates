@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
+  "versionCode": 12,
+  "versionName": "1.11",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Torretas montadas al frente de los muros al nivel actual de la muralla y creciendo junto con ellos."
+  "notes": "Escalera militar pegada al muro, resistencia de muros separada de pisos apilables, bloqueo hacia el exterior en muros intactos y cruce de zombis en muros destruidos."
 }
