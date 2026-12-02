@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.14",
+  "versionCode": 16,
+  "versionName": "1.15",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Paso fluido en todos los niveles de muralla, aterrizaje y daño por caída calculados hasta el siguiente nivel inferior, y mejoras ocultas hasta colocar su estructura."
+  "notes": "Aviso de actualización solo en menú/pausa, colisión física de zombies y orbes con edificios y muros, botón de salto funcional al usar joystick izquierdo, margen antirecorte en muros, muro trasero al colocar torretas y escaleras integradas dentro de la muralla."
 }
