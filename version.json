@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Modelos 3D profesionales y detallados para todos los personajes, armas, enemigos y edificios."
+  "notes": "Mira 1ra/3ra persona, muros con troneras y apilables, reemplazo muro->puerta, mochila llena, escala realista y gigantes en muralla."
 }
