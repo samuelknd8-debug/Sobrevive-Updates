@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.15",
+  "versionCode": 17,
+  "versionName": "1.16",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Aviso de actualización solo en menú/pausa, colisión física de zombies y orbes con edificios y muros, botón de salto funcional al usar joystick izquierdo, margen antirecorte en muros, muro trasero al colocar torretas y escaleras integradas dentro de la muralla."
+  "notes": "Autoayuda con línea de visión despejada, opción para desactivar autoayuda en ajustes y pausa, ajustes iniciales persistentes por defecto y pantalla de inicio más limpia."
 }
