@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.30",
+  "versionCode": 32,
+  "versionName": "1.31",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Regeneración de torretas destruidas con Reparar Todo, eliminación de mensajes escritos en partida e introducción progresiva de un nuevo tipo de zombie por horda."
+  "notes": "Estabilidad al iniciar la app y actualización automática con barra de carga integrada sobre la imagen del menú principal sin diálogos de confirmación."
 }
