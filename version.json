@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "1.21",
+  "versionCode": 23,
+  "versionName": "1.22",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Escena de muerte según la causa, gigante de 2.5 muros con acciones para 1/2/3 muros, objetos sólidos, muros no se regeneran al subir nivel, arma corta Escuadra inicial y ataque con salto/esquive/forcejeo de lobos."
+  "notes": "Botones QTE estilo control de consola más compactos, sin contador de toques y botón de forcejeo centrado en la mitad derecha."
 }
