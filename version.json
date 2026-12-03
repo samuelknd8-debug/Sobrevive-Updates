@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.18",
+  "versionCode": 20,
+  "versionName": "1.19",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Marcas de sangre progresivas alrededor de la pantalla desde 2/3 de vida, y latido lento de corazón con parpadeo rojo aturdidor por debajo de 1/4 de vida."
+  "notes": "Cierre lateral en muros y pilares de puertas del mismo grosor para eliminar huecos abiertos junto a las puertas."
 }
