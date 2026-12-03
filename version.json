@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "1.27",
+  "versionCode": 29,
+  "versionName": "1.28",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Los botones de cualquier cinemática QTE desaparecen automáticamente si la amenaza muere o deja de existir."
+  "notes": "Los lobos ya no pueden saltar ni alcanzar al jugador o aliados cuando están en un piso superior."
 }
