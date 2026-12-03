@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.26",
+  "versionCode": 28,
+  "versionName": "1.27",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Al ser derribado por un lobo, la vida solo empieza a bajar gradualmente (5.5 HP/s) hasta que aparece el botón de forcejeo."
+  "notes": "Los botones de cualquier cinemática QTE desaparecen automáticamente si la amenaza muere o deja de existir."
 }
