@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.20",
+  "versionCode": 22,
+  "versionName": "1.21",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Vibración al recibir daño, mercenarios tácticos con línea de tiro y apoyo mutuo, torretas apuntando a todo fuera del fuerte, balas en línea con sonidos reales por arma, mejoras realistas de armas y botón Salir al menú principal."
+  "notes": "Escena de muerte según la causa, gigante de 2.5 muros con acciones para 1/2/3 muros, objetos sólidos, muros no se regeneran al subir nivel, arma corta Escuadra inicial y ataque con salto/esquive/forcejeo de lobos."
 }
