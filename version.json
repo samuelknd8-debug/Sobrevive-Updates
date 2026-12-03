@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.25",
+  "versionCode": 27,
+  "versionName": "1.26",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Vibración alta al aparecer los botones de cualquier cinemática QTE."
+  "notes": "Al ser derribado por un lobo, la vida solo empieza a bajar gradualmente (5.5 HP/s) hasta que aparece el botón de forcejeo."
 }
