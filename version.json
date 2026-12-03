@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
+  "versionCode": 24,
+  "versionName": "1.23",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Botones QTE estilo control de consola más compactos, sin contador de toques y botón de forcejeo centrado en la mitad derecha."
+  "notes": "Escena visible de esquive y golpe al lobo, lanzamiento balístico por el aire al golpearlo y pérdida gradual de vida mientras el lobo está encima."
 }
