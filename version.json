@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.28",
+  "versionCode": 30,
+  "versionName": "1.29",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Los lobos ya no pueden saltar ni alcanzar al jugador o aliados cuando están en un piso superior."
+  "notes": "El temporizador de respuesta en cualquier cinemática QTE inicia exactamente al aparecer los botones."
 }
