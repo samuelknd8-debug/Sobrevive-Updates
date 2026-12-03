@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.24",
+  "versionCode": 26,
+  "versionName": "1.25",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Cinemáticas QTE interactivas para el ataque del lobo: cámara lateral al patear/lanzar al lobo, plano amplio de derribo, primer plano al rostro del lobo al forcejear y plano heroico al disparar y levantarse."
+  "notes": "Vibración alta al aparecer los botones de cualquier cinemática QTE."
 }
