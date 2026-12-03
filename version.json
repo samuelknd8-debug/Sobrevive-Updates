@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.17",
+  "versionCode": 19,
+  "versionName": "1.18",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Reparación de torretas (desactivada en Difícil; sin reparación en Épico), escalado gradual en escaleras al empujar y salto en la dirección del joystick."
+  "notes": "Marcas de sangre progresivas alrededor de la pantalla desde 2/3 de vida, y latido lento de corazón con parpadeo rojo aturdidor por debajo de 1/4 de vida."
 }
