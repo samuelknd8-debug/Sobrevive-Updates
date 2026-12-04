@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.34",
+  "versionCode": 36,
+  "versionName": "1.35",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
   "notes": "Torretas con verificación de línea de tiro despejada, torretas en el suelo con pedestal independiente sin muro y torretas en murallas montadas al muro exterior."
 }
