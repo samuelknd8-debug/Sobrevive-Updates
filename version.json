@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.31",
+  "versionCode": 33,
+  "versionName": "1.32",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Estabilidad al iniciar la app y actualización automática con barra de carga integrada sobre la imagen del menú principal sin diálogos de confirmación."
+  "notes": "Torretas con verificación de línea de tiro despejada, torretas en el suelo con pedestal independiente sin muro y torretas en murallas montadas al muro exterior."
 }
