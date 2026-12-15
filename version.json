@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "1.63",
+  "versionCode": 65,
+  "versionName": "1.64",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Modelos 3D reales desde Blender (Fuerzas Especiales, zombis, armas, pinos y rocas), audios de intro/menu y controles con mouse en escritorio."
+  "notes": "Entradas en murallas nivel 2+, estilo de caminar Gears of War 3, modo pintar/auto-avance al construir, construccion frontal en 1ra/3ra persona y murallas mas altas."
 }
