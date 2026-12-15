@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "1.68",
+  "versionCode": 70,
+  "versionName": "1.69",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Modo pintar arrastrando en vista aerea + auto-avance inteligente + toque en mitad derecha."
+  "notes": "Modo pintar con mando izquierdo, auto-avance en mismo nivel y quitar muros nivel 2+ por nivel o todos."
 }
