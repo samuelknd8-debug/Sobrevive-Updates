@@ -1,6 +1,6 @@
 {
-  "versionCode": 67,
-  "versionName": "1.66",
+  "versionCode": 68,
+  "versionName": "1.67",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Toque en mitad derecha coloca exactamente 1 pieza donde esta la sombra; arrastre >18px pinta multiples."
+  "notes": "Torreta sobre muro unificada al quitar, control con mando izquierdo y 1 pieza por toque en mismo nivel."
 }
