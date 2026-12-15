@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "1.64",
+  "versionCode": 66,
+  "versionName": "1.65",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Entradas en murallas nivel 2+, estilo de caminar Gears of War 3, modo pintar/auto-avance al construir, construccion frontal en 1ra/3ra persona y murallas mas altas."
+  "notes": "Colocacion con toque en la mitad derecha, sombra individual en nivel 2+ y sin boton Colocar."
 }
