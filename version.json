@@ -1,6 +1,6 @@
 {
-  "versionCode": 68,
-  "versionName": "1.67",
+  "versionCode": 69,
+  "versionName": "1.68",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Torreta sobre muro unificada al quitar, control con mando izquierdo y 1 pieza por toque en mismo nivel."
+  "notes": "Modo pintar arrastrando en vista aerea + auto-avance inteligente + toque en mitad derecha."
 }
