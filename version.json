@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "1.65",
+  "versionCode": 67,
+  "versionName": "1.66",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Colocacion con toque en la mitad derecha, sombra individual en nivel 2+ y sin boton Colocar."
+  "notes": "Toque en mitad derecha coloca exactamente 1 pieza donde esta la sombra; arrastre >18px pinta multiples."
 }
