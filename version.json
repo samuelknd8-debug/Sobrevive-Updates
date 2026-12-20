@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "1.73",
+  "versionCode": 75,
+  "versionName": "1.74",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Rediseño 3D completo (zombis animados, escupidor, oso, payaso, conejo, torreta y botiquín), más iluminación nocturna, muros escalan por tienda, botón X en colocación, trote táctico con arma a 2 manos y efecto de cambio de arma."
+  "notes": "Corrección crítica en Android WebView: carga nativa de todos los modelos .glb vía AndroidBridge (protagonista, zombis, escupidor, brute, lobo, oso, payaso, conejo, torreta, botiquín y soldados)."
 }
