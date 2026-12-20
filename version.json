@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "1.70",
+  "versionCode": 72,
+  "versionName": "1.71",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Vista aerea por defecto al colocar objetos y regreso automatico a la vista anterior al terminar."
+  "notes": "Modelos 3D en Blender alineados a cover.jpg (protagonista, rifle plasma, torreta doble, juggernaut, escupidor, lobos y murallas de piedra con musgo)."
 }
