@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "1.78",
+  "versionCode": 80,
+  "versionName": "1.79",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Rediseño realista completo: protagonista estilo portada, mercenarios hombre/mujer, zombies infectados, edificios, armas, árboles variados, pasto y animaciones."
+  "notes": "Optimización de FPS en Android, postura de apuntado de la protagonista al disparar y tonos de piel enfermos variados en zombies humanos."
 }
