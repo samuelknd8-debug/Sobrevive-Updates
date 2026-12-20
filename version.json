@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "1.75",
+  "versionCode": 77,
+  "versionName": "1.76",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Trote moderado del jugador con postura clara de sacar/apuntar arma, rango real de colisión cuerpo a cuerpo y animación de ataque/embestida en cada zombi."
+  "notes": "Hotfix: corrige congelamiento de renderizado por alcance de variable meleeReach en el ciclo de combate."
 }
