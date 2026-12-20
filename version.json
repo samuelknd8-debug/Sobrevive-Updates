@@ -1,6 +1,6 @@
 {
-  "versionCode": 81,
-  "versionName": "1.80",
+  "versionCode": 82,
+  "versionName": "1.81",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Arma visible en mano y apuntado estable al objetivo sin giro lateral, y rocas/árboles asentados firmemente sobre el terreno."
+  "notes": "Colisión de balas con altura real (no golpea si disparas arriba), arma visible también en 1ª persona, postura de pie frontal estable y depósitos exteriores asentados en el terreno."
 }
