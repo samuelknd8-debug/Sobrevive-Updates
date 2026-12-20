@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "1.72",
+  "versionCode": 74,
+  "versionName": "1.73",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Modelos 3D AAA realistas (protagonista animada con AnimationMixer, Juggernaut realista, texturas PBR Poly Haven de piedra con musgo en murallas e iluminacion nocturna atmosferica)."
+  "notes": "Rediseño 3D completo (zombis animados, escupidor, oso, payaso, conejo, torreta y botiquín), más iluminación nocturna, muros escalan por tienda, botón X en colocación, trote táctico con arma a 2 manos y efecto de cambio de arma."
 }
