@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "1.79",
+  "versionCode": 81,
+  "versionName": "1.80",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Optimización de FPS en Android, postura de apuntado de la protagonista al disparar y tonos de piel enfermos variados en zombies humanos."
+  "notes": "Arma visible en mano y apuntado estable al objetivo sin giro lateral, y rocas/árboles asentados firmemente sobre el terreno."
 }
