@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "1.76",
+  "versionCode": 78,
+  "versionName": "1.77",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Hotfix: corrige congelamiento de renderizado por alcance de variable meleeReach en el ciclo de combate."
+  "notes": "Corrección de ejes Mixamo en brazos de la protagonista: postura real a 2 manos al disparar, trote táctico y cambio de arma."
 }
