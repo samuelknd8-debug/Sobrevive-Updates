@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "1.71",
+  "versionCode": 73,
+  "versionName": "1.72",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Modelos 3D en Blender alineados a cover.jpg (protagonista, rifle plasma, torreta doble, juggernaut, escupidor, lobos y murallas de piedra con musgo)."
+  "notes": "Modelos 3D AAA realistas (protagonista animada con AnimationMixer, Juggernaut realista, texturas PBR Poly Haven de piedra con musgo en murallas e iluminacion nocturna atmosferica)."
 }
