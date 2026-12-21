@@ -1,6 +1,6 @@
 {
-  "versionCode": 85,
-  "versionName": "1.84",
+  "versionCode": 86,
+  "versionName": "1.85",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Torso y cabeza estables al disparar quieto sin girar, fogonazo del arma se apaga de inmediato al soltar el disparo, y animación/velocidad reducida al desplazarse de lado o hacia atrás."
+  "notes": "Corregida la cabeza al disparar quieto, eliminado giro de 90 grados del torso al retroceder, paso lateral humano natural en piernas manteniendo torso/arma al frente y reducción clara de velocidad (45% atrás / 62% lado)."
 }
