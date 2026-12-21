@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "1.83",
+  "versionCode": 85,
+  "versionName": "1.84",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Arma 100% visible en las manos del jugador y mercenarios (corregido bug que la enterraba bajo el suelo), orientación frontal de rifle/escopeta y poses de agarre reales según el arma elegida (pistola a dos manos, rifles al hombro y bazuca sobre el hombro)."
+  "notes": "Torso y cabeza estables al disparar quieto sin girar, fogonazo del arma se apaga de inmediato al soltar el disparo, y animación/velocidad reducida al desplazarse de lado o hacia atrás."
 }
