@@ -1,6 +1,6 @@
 {
-  "versionCode": 94,
-  "versionName": "1.93",
+  "versionCode": 95,
+  "versionName": "1.94",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Bloqueo real de disparo al estar caído, desconexión de jugador lo elimina/da por muerto y si sale el anfitrión termina la partida, y zombies pueden salir de la fortaleza por muros destruidos."
+  "notes": "Animación realista de piernas, rodillas y cadera al arrastrarse caído empujando con los pies en sincronía con el brazo derecho."
 }
