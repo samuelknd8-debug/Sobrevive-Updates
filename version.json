@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "1.87",
+  "versionCode": 89,
+  "versionName": "1.88",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Corregido congelamiento del juego al morir el primer zombie de la horda."
+  "notes": "Zombies animados ahora mantienen los brazos al frente (sin atravesar el cuerpo) con zarpazo al atacar, y transición suave del terreno en el borde de la base para evitar que jugador o zombies se hundan."
 }
