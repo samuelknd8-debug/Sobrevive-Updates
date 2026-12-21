@@ -1,6 +1,6 @@
 {
-  "versionCode": 96,
-  "versionName": "1.95",
+  "versionCode": 97,
+  "versionName": "1.96",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Animación realista de piernas, rodillas y cadera al arrastrarse caído empujando con los pies en sincronía con el brazo derecho."
+  "notes": "IA de zombis mejorada: persiguen directo a jugadores con paso libre, detectan puertas abiertas/huecos y atacan muros en ruta."
 }
