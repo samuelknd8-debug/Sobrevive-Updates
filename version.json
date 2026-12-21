@@ -1,6 +1,6 @@
 {
-  "versionCode": 91,
-  "versionName": "1.90",
+  "versionCode": 92,
+  "versionName": "1.91",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Distintivo único por jugador en multijugador (color J1/J2/J3/J4, aro en el suelo, parche táctico en pecho/mochila y etiqueta flotante con emblema)."
+  "notes": "Zombies persiguen a todos los jugadores vivos e ignoran a los caídos, sincronización de edificios y torretas destruidas para el cliente, y caída natural con arrastre lento con una mano mientras la otra sostiene el abdomen sangrando."
 }
