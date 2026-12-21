@@ -1,6 +1,6 @@
 {
-  "versionCode": 90,
-  "versionName": "1.89",
+  "versionCode": 91,
+  "versionName": "1.90",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Sincronización autoritativa en multijugador: armas/animación de jugadores remotos, posiciones/vida de zombies compartidas entre host y cliente, y cambio de día controlado solo por el host al eliminar toda la horda."
+  "notes": "Distintivo único por jugador en multijugador (color J1/J2/J3/J4, aro en el suelo, parche táctico en pecho/mochila y etiqueta flotante con emblema)."
 }
