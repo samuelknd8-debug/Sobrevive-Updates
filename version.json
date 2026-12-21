@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "1.81",
+  "versionCode": 83,
+  "versionName": "1.82",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Colisión de balas con altura real (no golpea si disparas arriba), arma visible también en 1ª persona, postura de pie frontal estable y depósitos exteriores asentados en el terreno."
+  "notes": "Corrección de pose T con brazos abiertos al estar quieto y mayor visibilidad/escala del arma en mano."
 }
