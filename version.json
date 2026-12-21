@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "1.85",
+  "versionCode": 87,
+  "versionName": "1.86",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Corregida la cabeza al disparar quieto, eliminado giro de 90 grados del torso al retroceder, paso lateral humano natural en piernas manteniendo torso/arma al frente y reducción clara de velocidad (45% atrás / 62% lado)."
+  "notes": "Mercenarios con movimiento lateral/retroceso y torso estable sin deformación, zombies y conejo asentados sobre el terreno con brazos al frente y ataque visible de cerca, y rocas sólidas sin transparencias."
 }
