@@ -1,6 +1,6 @@
 {
-  "versionCode": 89,
-  "versionName": "1.88",
+  "versionCode": 90,
+  "versionName": "1.89",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Zombies animados ahora mantienen los brazos al frente (sin atravesar el cuerpo) con zarpazo al atacar, y transición suave del terreno en el borde de la base para evitar que jugador o zombies se hundan."
+  "notes": "Sincronización autoritativa en multijugador: armas/animación de jugadores remotos, posiciones/vida de zombies compartidas entre host y cliente, y cambio de día controlado solo por el host al eliminar toda la horda."
 }
