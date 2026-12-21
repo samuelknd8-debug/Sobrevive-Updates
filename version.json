@@ -1,6 +1,6 @@
 {
-  "versionCode": 83,
-  "versionName": "1.82",
+  "versionCode": 84,
+  "versionName": "1.83",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Corrección de pose T con brazos abiertos al estar quieto y mayor visibilidad/escala del arma en mano."
+  "notes": "Arma 100% visible en las manos del jugador y mercenarios (corregido bug que la enterraba bajo el suelo), orientación frontal de rifle/escopeta y poses de agarre reales según el arma elegida (pistola a dos manos, rifles al hombro y bazuca sobre el hombro)."
 }
