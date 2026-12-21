@@ -1,6 +1,6 @@
 {
-  "versionCode": 93,
-  "versionName": "1.92",
+  "versionCode": 94,
+  "versionName": "1.93",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Hotfix: restaurada la inicialización de playerMesh que bloqueaba los botones del menú principal y el silenciado automático al minimizar la app."
+  "notes": "Bloqueo real de disparo al estar caído, desconexión de jugador lo elimina/da por muerto y si sale el anfitrión termina la partida, y zombies pueden salir de la fortaleza por muros destruidos."
 }
