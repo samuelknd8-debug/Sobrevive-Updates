@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "2.02",
+  "versionCode": 104,
+  "versionName": "2.03",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Costo progresivo en Barracon Mercenario y Taller del Ingeniero, y actualizacion del documento vivo README.md."
+  "notes": "IA de zombis estabilizada sin oscilaciones ni baile al caminar, y correccion de conteo en mochila y compra x5 para costos progresivos."
 }
