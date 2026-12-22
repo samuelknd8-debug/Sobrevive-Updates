@@ -1,6 +1,6 @@
 {
-  "versionCode": 97,
-  "versionName": "1.96",
+  "versionCode": 98,
+  "versionName": "1.97",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "IA de zombis mejorada: persiguen directo a jugadores con paso libre, detectan puertas abiertas/huecos y atacan muros en ruta."
+  "notes": "Zombis siguen altura del terreno sin hundirse, sombras siguen al jugador en todo el mapa y diseno de muros por mejora de tienda."
 }
