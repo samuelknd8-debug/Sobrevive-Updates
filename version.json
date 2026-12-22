@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "1.98",
+  "versionCode": 100,
+  "versionName": "1.99",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Lobos orientados al frente, manos y agarre de mercenarios corregidos, armas de mercenarios por mejora de tienda y proyectiles 3D realistas."
+  "notes": "Lanzallamas realista con fuego y humo, escaleras sin traspasar techo, boton cancelar limpio, sin seleccion accidental y arboles sobre terreno."
 }
