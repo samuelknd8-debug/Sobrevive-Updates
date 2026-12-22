@@ -1,6 +1,6 @@
 {
-  "versionCode": 101,
-  "versionName": "2.00",
+  "versionCode": 102,
+  "versionName": "2.01",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Conejos explosivos visibles y caida realista de zombis al morir sin quedarse a medio caer."
+  "notes": "Empuñadura IK realista de armas, colisiones de aliados con muros, escaleras mas amplias, misil RPG-7 unificado, postura erguida de reparadores y animacion realista de zombis."
 }
