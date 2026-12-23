@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "2.03",
+  "versionCode": 105,
+  "versionName": "2.04",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "IA de zombis estabilizada sin oscilaciones ni baile al caminar, y correccion de conteo en mochila y compra x5 para costos progresivos."
+  "notes": "Todos los edificios son destruibles y reconstruibles con costo variable (excepto en Épico), torreta en piso bloquea apilado, sincronización multijugador completa, mejoras de QTE/UI/mochila y corrección de 18 bugs de lógica, IA y memoria."
 }
