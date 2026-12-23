@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "2.10",
+  "versionCode": 112,
+  "versionName": "2.11",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Corrección de sonido en partida: desbloqueo y reanudación automática del motor WebAudio en WebView al tocar pantalla, iniciar partida o volver del segundo plano."
+  "notes": "Animación de muerte para conejos explosivos y actualización del documento vivo del proyecto (README.md)."
 }
