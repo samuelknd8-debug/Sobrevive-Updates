@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "2.04",
+  "versionCode": 106,
+  "versionName": "2.05",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Todos los edificios son destruibles y reconstruibles con costo variable (excepto en Épico), torreta en piso bloquea apilado, sincronización multijugador completa, mejoras de QTE/UI/mochila y corrección de 18 bugs de lógica, IA y memoria."
+  "notes": "Costo incremental en Torretas Automáticas ($120 + $80×N y ⚙️10 + ⚙️5×N, incluyendo compra ×5 y conteo de activas + mochila + en mano)."
 }
