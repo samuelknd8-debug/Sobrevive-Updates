@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "2.09",
+  "versionCode": 111,
+  "versionName": "2.10",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Textura de granito real en rocas y depósitos minerales, y corrección de color verde natural en pasto y pinos que aparecían blancos."
+  "notes": "Corrección de sonido en partida: desbloqueo y reanudación automática del motor WebAudio en WebView al tocar pantalla, iniciar partida o volver del segundo plano."
 }
