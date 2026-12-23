@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "2.07",
+  "versionCode": 109,
+  "versionName": "2.08",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Rocas y minerales sólidos sin transparencia en Blender, y nuevos modelos compactos de Barracón de Mercenarios y Taller del Ingeniero."
+  "notes": "Rocas y minerales suaves sin facetas triangulares, ingreso base automático de oro para evitar bloqueo económico y mercenarios que rodean al jugador y entre sí sin empujarse."
 }
