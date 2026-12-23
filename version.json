@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "2.08",
+  "versionCode": 110,
+  "versionName": "2.09",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Rocas y minerales suaves sin facetas triangulares, ingreso base automático de oro para evitar bloqueo económico y mercenarios que rodean al jugador y entre sí sin empujarse."
+  "notes": "Textura de granito real en rocas y depósitos minerales, y corrección de color verde natural en pasto y pinos que aparecían blancos."
 }
