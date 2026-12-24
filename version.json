@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "2.11",
+  "versionCode": 113,
+  "versionName": "2.12",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Animación de muerte para conejos explosivos y actualización del documento vivo del proyecto (README.md)."
+  "notes": "Ametralladora sin bípode, fogonazo corregido, casquillos y marcas de bala, torretas de 1 y 2 cañones (Nv.4), balas desde punta de cañón, ingenieros con planos, colisión reforzada en muros, bazuca con empuje radial y velocidad atrás/lateral menor al zombi."
 }
