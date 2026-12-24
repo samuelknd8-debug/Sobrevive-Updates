@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "2.12",
+  "versionCode": 114,
+  "versionName": "2.13",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Ametralladora sin bípode, fogonazo corregido, casquillos y marcas de bala, torretas de 1 y 2 cañones (Nv.4), balas desde punta de cañón, ingenieros con planos, colisión reforzada en muros, bazuca con empuje radial y velocidad atrás/lateral menor al zombi."
+  "notes": "Torretas realmente de 1 cañón en Nv.1–3 y de 2 cañones (turret_cover.glb) solo en Nv.4 disparando desde ambas puntas, y carga prioritaria con reintento de modelos GLB en todas las armas."
 }
