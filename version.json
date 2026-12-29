@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "2.14",
+  "versionCode": 116,
+  "versionName": "2.15",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Auditoría fotorrealista PBR completa de los 33 modelos 3D (ojos con pupilas, SSS facial, manos de 5 dedos visibles en zombis, pelaje fino en oso/lobo/conejo), nuevo Campamento Minero a escala real y vagonetas animadas sobre rieles en Campamento Minero y Fundidora."
+  "notes": "Pivotes normalizados sobre el terreno (Z=0 y falda de cimentación -0.12m), mallas físicas COL_ de 0.35m en edificios transitables y rocas, y física anti-tunneling de 6 sub-pasos con rebote realista contra muros al morir o recibir impactos graves."
 }
