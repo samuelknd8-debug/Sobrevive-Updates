@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "2.19",
+  "versionCode": 121,
+  "versionName": "2.20",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Selector de Calidad Gráfica (Baja/Media/Alta) con resolución, sombras y distancia ajustables, brazos y manos tácticas en 1ra persona, colisión de troncos de árboles con astillas de madera, propulsor de plasma aditivo y humo denso en misil de bazuca, y mecánica anti-farming entre oleadas (reloj de presión + frenesí del último zombi)."
+  "notes": "Multi-touch simultáneo en botones superiores derechos con joystick activo, menú de Ajustes y Pausa responsive en 2 columnas para pantallas horizontales, escalado progresivo anti-farming de velocidad sin saltar oleadas (tras 90s +25% cada 20s, máx 2.2x), y navegación radial suave + unstuck boost para que los zombis rodeen rocas sin atascarse."
 }
