@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "2.16",
+  "versionCode": 118,
+  "versionName": "2.17",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Balística y movimiento 100% por Raycaster sobre mallas reales COL_ con THREE.DoubleSide (sin cajas Box3 ni cilindros fantasma en rocas o interiores huecos), hitboxes precisos centrados en el hueso real del torso de zombis/criaturas y desactivación de caché en Android WebView."
+  "notes": "Marcas de impacto alineadas a la normal real (0.015m offset), bazuca con misil RPG-7 iluminado/explosión de fuego y quemadura, lanzallamas con hollín al contacto, zombis con wall-sliding anti-atasco y 3 arquetipos de marcha, escopeta orientada al frente, brazos y manos visibles en FPS, y puños cerrados de agarre en los 4 modelos humanos."
 }
