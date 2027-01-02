@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "2.15",
+  "versionCode": 117,
+  "versionName": "2.16",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Pivotes normalizados sobre el terreno (Z=0 y falda de cimentación -0.12m), mallas físicas COL_ de 0.35m en edificios transitables y rocas, y física anti-tunneling de 6 sub-pasos con rebote realista contra muros al morir o recibir impactos graves."
+  "notes": "Balística y movimiento 100% por Raycaster sobre mallas reales COL_ con THREE.DoubleSide (sin cajas Box3 ni cilindros fantasma en rocas o interiores huecos), hitboxes precisos centrados en el hueso real del torso de zombis/criaturas y desactivación de caché en Android WebView."
 }
