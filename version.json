@@ -1,6 +1,6 @@
 {
-  "versionCode": 119,
-  "versionName": "2.18",
+  "versionCode": 120,
+  "versionName": "2.19",
   "apkUrl": "https://raw.githubusercontent.com/samuelknd8-debug/Sobrevive-Updates/main/Sobrevive-3D.apk",
-  "notes": "Optimización WebGL 60 FPS en combate (InstancedMesh para partículas, llamas, humo, decals, casquillos y balas; -70% drawCalls), interior abierto transitable en Barracón (COL_barracks), culling de frustum en enemigos, pre-compilación GPU de texturas/shaders, y suite completa de QA automatizado + CI/CD."
+  "notes": "Selector de Calidad Gráfica (Baja/Media/Alta) con resolución, sombras y distancia ajustables, brazos y manos tácticas en 1ra persona, colisión de troncos de árboles con astillas de madera, propulsor de plasma aditivo y humo denso en misil de bazuca, y mecánica anti-farming entre oleadas (reloj de presión + frenesí del último zombi)."
 }
